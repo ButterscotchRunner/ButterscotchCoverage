@@ -1,4 +1,4 @@
-**Progress:** 1382/3783 (36.531853026698386%)
+**Progress:** 1387/3783 (36.664023261961404%)
 
 | GML Function | Implemented in Butterscotch? | Added In | Removed In |
 | - | - | - | - |
@@ -382,8 +382,8 @@
 | `display_get_height` | ✅ | GM:S 1.0.98 |  |
 | `display_get_orientation` | 🚫 | GM:S 1.0.98 |  |
 | `display_get_width` | ✅ | GM:S 1.0.98 |  |
-| `display_mouse_get_x` | 🚫 | GM:S 1.0.98 |  |
-| `display_mouse_get_y` | 🚫 | GM:S 1.0.98 |  |
+| `display_mouse_get_x` | ✅ | GM:S 1.0.98 |  |
+| `display_mouse_get_y` | ✅ | GM:S 1.0.98 |  |
 | `display_mouse_set` | 🚫 | GM:S 1.0.98 |  |
 | `display_reset` | 🚫 | GM:S 1.0.98 |  |
 | `display_set_all` | 🚫 | GM:S 1.0.98 | GM:S 2.3.7.474 |
@@ -1070,7 +1070,7 @@
 | `power` | ✅ | GM:S 1.0.98 |  |
 | `radtodeg` | ✅ | GM:S 1.0.98 |  |
 | `random` | ✅ | GM:S 1.0.98 |  |
-| `random_get_seed` | 🚫 | GM:S 1.0.98 |  |
+| `random_get_seed` | ✅ | GM:S 1.0.98 |  |
 | `random_range` | ✅ | GM:S 1.0.98 |  |
 | `random_set_seed` | ✅ | GM:S 1.0.98 |  |
 | `randomize` | ✅ | GM:S 1.0.98 |  |
@@ -2228,7 +2228,7 @@
 | `gpu_get_blendmode_srcalpha` | 🚫 | WAD Version 15 |  |
 | `gpu_get_colorwriteenable` | 🚫 | WAD Version 15 |  |
 | `gpu_get_cullmode` | 🚫 | WAD Version 15 |  |
-| `gpu_get_fog` | 🚫 | WAD Version 15 |  |
+| `gpu_get_fog` | ✅ | WAD Version 15 |  |
 | `gpu_get_state` | 🚫 | WAD Version 15 |  |
 | `gpu_get_texfilter` | 🚫 | WAD Version 15 |  |
 | `gpu_get_texfilter_ext` | 🚫 | WAD Version 15 |  |
@@ -3356,7 +3356,7 @@
 | `array_first` | 🚫 | GM 2022.11.0.73 |  |
 | `array_foreach` | 🚫 | GM 2022.11.0.73 |  |
 | `array_intersection` | 🚫 | GM 2022.11.0.73 |  |
-| `array_last` | 🚫 | GM 2022.11.0.73 |  |
+| `array_last` | ✅ | GM 2022.11.0.73 |  |
 | `array_map` | 🚫 | GM 2022.11.0.73 |  |
 | `array_map_ext` | 🚫 | GM 2022.11.0.73 |  |
 | `array_reduce` | 🚫 | GM 2022.11.0.73 |  |
